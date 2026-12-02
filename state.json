@@ -318,7 +318,7 @@
   "33": {
    "letter": "3",
    "b": "b/33.4a7ed3d324fede43.json",
-   "bc": "pending",
+   "bc": "cb59c385a5b0e68206363eadf01e99343bdec8e7",
    "n": 896,
    "s": "2026-12-02T13:36:07.963Z",
    "rebased": "2026-12-02T13:38:07.963Z",
@@ -400,7 +400,7 @@
    "s": "2026-11-26T11:34:57.078Z",
    "rebased": "2026-11-26T11:36:57.078Z",
    "d": "d/61.1ab93cefd5557f03.json",
-   "dc": "pending",
+   "dc": "cb59c385a5b0e68206363eadf01e99343bdec8e7",
    "parts": {
     "ang": [
      "p/cfe5537f95f41351.json",
@@ -2287,7 +2287,7 @@
    "s": "2026-11-27T09:13:09.275Z",
    "rebased": "2026-11-27T09:15:09.275Z",
    "d": "d/62.837e3e487cceb137.json",
-   "dc": "pending",
+   "dc": "cb59c385a5b0e68206363eadf01e99343bdec8e7",
    "parts": {
     "bac": [
      "p/b123ccd08ce3aacb.json",
@@ -4591,7 +4591,7 @@
    "s": "2026-11-26T00:00:04.835Z",
    "rebased": "2026-11-26T00:02:04.835Z",
    "d": "d/64.71a027d2a78ece8f.json",
-   "dc": "pending",
+   "dc": "cb59c385a5b0e68206363eadf01e99343bdec8e7",
    "parts": {
     "dél": [
      "p/8b189423a5e6eed2.json",
@@ -5793,7 +5793,7 @@
    "s": "2026-11-26T00:00:18.325Z",
    "rebased": "2026-11-26T00:02:18.325Z",
    "d": "d/65.dc353df93ce1fde6.json",
-   "dc": "pending",
+   "dc": "cb59c385a5b0e68206363eadf01e99343bdec8e7",
    "parts": {
     "eig": [
      "p/a58a52254daebb0d.json",
@@ -7060,7 +7060,7 @@
    "s": "2026-11-26T11:34:31.831Z",
    "rebased": "2026-11-26T11:36:31.831Z",
    "d": "d/66.e2f7ea06569754db.json",
-   "dc": "pending",
+   "dc": "cb59c385a5b0e68206363eadf01e99343bdec8e7",
    "parts": {
     "fra": [
      "p/fe5208b80485b79b.json",
@@ -7927,7 +7927,7 @@
    "s": "2026-11-26T11:35:07.251Z",
    "rebased": "2026-11-26T11:37:07.251Z",
    "d": "d/67.5bcabe763ab3d712.json",
-   "dc": "pending",
+   "dc": "cb59c385a5b0e68206363eadf01e99343bdec8e7",
    "parts": {
     "gho": [
      "p/92ce48f82aa6e037.json",
@@ -10051,7 +10051,7 @@
    "s": "2026-11-26T18:11:11.139Z",
    "rebased": "2026-11-26T18:13:11.139Z",
    "d": "d/69.86bf562d419cc6ab.json",
-   "dc": "pending",
+   "dc": "cb59c385a5b0e68206363eadf01e99343bdec8e7",
    "parts": {
     "ita": [
      "p/8c761f6bba5c1952.json",
@@ -13153,7 +13153,7 @@
    "s": "2026-11-27T09:12:40.953Z",
    "rebased": "2026-11-27T09:14:40.953Z",
    "d": "d/73.8accf20fe4cffd87.json",
-   "dc": "pending",
+   "dc": "cb59c385a5b0e68206363eadf01e99343bdec8e7",
    "parts": {
     "sou": [
      "p/104a200216e5ae39.json",
@@ -14910,7 +14910,7 @@
    "s": "2026-11-27T11:30:08.281Z",
    "rebased": "2026-11-27T11:32:08.281Z",
    "d": "d/74.19fd53b16902b6da.json",
-   "dc": "pending",
+   "dc": "cb59c385a5b0e68206363eadf01e99343bdec8e7",
    "parts": {
     "the": [
      "p/8b89efd67838664e.json",
@@ -16102,7 +16102,7 @@
    "s": "2026-11-26T00:00:21.369Z",
    "rebased": "2026-11-26T00:02:21.369Z",
    "d": "d/75.d06ca64258de59fb.json",
-   "dc": "pending",
+   "dc": "cb59c385a5b0e68206363eadf01e99343bdec8e7",
    "parts": {
     "uni": [
      "p/a06e2d9417cb5468.json",
@@ -16899,7 +16899,7 @@
    "s": "2026-11-27T09:12:38.407Z",
    "rebased": "2026-11-27T09:14:38.407Z",
    "d": "d/76.48db5b1c353e6ace.json",
-   "dc": "pending",
+   "dc": "cb59c385a5b0e68206363eadf01e99343bdec8e7",
    "parts": {
     "vym": [
      "p/7fb96e33df5679df.json",
@@ -17696,7 +17696,7 @@
    "s": "2026-11-27T09:12:09.628Z",
    "rebased": "2026-11-27T09:14:09.628Z",
    "d": "d/77.c5dca1b4fccdf0e4.json",
-   "dc": "pending",
+   "dc": "cb59c385a5b0e68206363eadf01e99343bdec8e7",
    "parts": {
     "war": [
      "p/b23848db13b39eff.json",
@@ -18394,12 +18394,12 @@
   "79": {
    "letter": "y",
    "b": "b/79.3d13118c9b73af15.json",
-   "bc": "pending",
+   "bc": "cb59c385a5b0e68206363eadf01e99343bdec8e7",
    "n": 2883,
    "s": "2026-12-02T13:36:04.026Z",
    "rebased": "2026-12-02T13:38:04.026Z",
    "d": "d/79.3fe6d780571d9828.json",
-   "dc": "pending",
+   "dc": "cb59c385a5b0e68206363eadf01e99343bdec8e7",
    "parts": {
     "yea": [
      "p/1995a63079c1ac56.json",
@@ -18418,7 +18418,7 @@
     ],
     "you": [
      "p/f86512560c43734c.json",
-     "pending",
+     "c36029057193c34630b1e7d0ca28b4d0225df9a3",
      990
     ],
     "yag": [
@@ -18498,7 +18498,7 @@
     ],
     "yan": [
      "p/a530943e90b8c506.json",
-     "pending",
+     "c36029057193c34630b1e7d0ca28b4d0225df9a3",
      140
     ],
     "yed": [
@@ -18508,7 +18508,7 @@
     ],
     "yon": [
      "p/1af164b189710fd8.json",
-     "pending",
+     "c36029057193c34630b1e7d0ca28b4d0225df9a3",
      46
     ],
     "yue": [
@@ -18523,7 +18523,7 @@
     ],
     "yaz": [
      "p/01fa74cff2fcce72.json",
-     "pending",
+     "c36029057193c34630b1e7d0ca28b4d0225df9a3",
      14
     ],
     "yer": [
@@ -18548,7 +18548,7 @@
     ],
     "yeo": [
      "p/487118851c79566c.json",
-     "pending",
+     "c36029057193c34630b1e7d0ca28b4d0225df9a3",
      124
     ],
     "yuc": [
@@ -18563,7 +18563,7 @@
     ],
     "yem": [
      "p/a38b997a2b3470a6.json",
-     "pending",
+     "c36029057193c34630b1e7d0ca28b4d0225df9a3",
      5
     ],
     "yul": [
@@ -19014,7 +19014,7 @@
    "s": "2026-11-27T02:40:41.569Z",
    "rebased": "2026-11-27T02:42:41.569Z",
    "d": "d/430.4bbbee499acf2b0f.json",
-   "dc": "pending",
+   "dc": "cb59c385a5b0e68206363eadf01e99343bdec8e7",
    "parts": {
     "анн": [
      "p/b3715e59ba4a4903.json",
@@ -21153,7 +21153,7 @@
    "s": "2026-11-26T11:34:44.691Z",
    "rebased": "2026-11-26T11:36:44.691Z",
    "d": "d/432.4eccbe2051138ee9.json",
-   "dc": "pending",
+   "dc": "cb59c385a5b0e68206363eadf01e99343bdec8e7",
    "parts": {
     "вим": [
      "p/7fb96e33df5679df.json",
@@ -22090,7 +22090,7 @@
    "s": "2026-11-26T18:10:34.071Z",
    "rebased": "2026-11-26T18:12:34.071Z",
    "d": "d/433.6625362f27f66ac7.json",
-   "dc": "pending",
+   "dc": "cb59c385a5b0e68206363eadf01e99343bdec8e7",
    "parts": {
     "гил": [
      "p/0acd045f8b0e3927.json",
@@ -22822,7 +22822,7 @@
    "s": "2026-11-27T02:40:49.177Z",
    "rebased": "2026-11-27T02:42:49.177Z",
    "d": "d/434.b1e35957ad9ac89f.json",
-   "dc": "pending",
+   "dc": "cb59c385a5b0e68206363eadf01e99343bdec8e7",
    "parts": {
     "дне": [
      "p/96306689404351dc.json",
@@ -24122,7 +24122,7 @@
    "s": "2026-11-27T09:12:52.915Z",
    "rebased": "2026-11-27T09:14:52.915Z",
    "d": "d/437.d0e888dd9a426d9c.json",
-   "dc": "pending",
+   "dc": "cb59c385a5b0e68206363eadf01e99343bdec8e7",
    "parts": {
     "зер": [
      "p/e099dbbdeffedb1f.json",
@@ -26149,7 +26149,7 @@
    "s": "2026-11-27T09:12:22.233Z",
    "rebased": "2026-11-27T09:14:22.233Z",
    "d": "d/441.f3abb55fa8d01b24.json",
-   "dc": "pending",
+   "dc": "cb59c385a5b0e68206363eadf01e99343bdec8e7",
    "parts": {
     "сме": [
      "p/c81899d3a3298f55.json",
@@ -27476,7 +27476,7 @@
    "s": "2026-11-26T11:34:26.088Z",
    "rebased": "2026-11-26T11:36:26.088Z",
    "d": "d/442.4fad7686daf04944.json",
-   "dc": "pending",
+   "dc": "cb59c385a5b0e68206363eadf01e99343bdec8e7",
    "parts": {
     "тай": [
      "p/b8722046b244a2d7.json",
@@ -30230,7 +30230,7 @@
    "s": "2026-11-26T11:34:54.405Z",
    "rebased": "2026-11-26T11:36:54.405Z",
    "d": "d/447.4cbf4ccef57494ad.json",
-   "dc": "pending",
+   "dc": "cb59c385a5b0e68206363eadf01e99343bdec8e7",
    "parts": {
     "час": [
      "p/d4e5b4c111e12827.json",
@@ -31563,7 +31563,7 @@
    "s": "2026-11-26T18:10:23.591Z",
    "rebased": "2026-11-26T18:12:23.591Z",
    "d": "d/43d.4143487315a7e84c.json",
-   "dc": "pending",
+   "dc": "cb59c385a5b0e68206363eadf01e99343bdec8e7",
    "parts": {
     "ноч": [
      "p/873760abe5a172e1.json",
@@ -32256,7 +32256,7 @@
    "s": "2026-11-26T00:00:11.923Z",
    "rebased": "2026-11-26T00:02:11.923Z",
    "d": "d/6f.98e296c096da79f3.json",
-   "dc": "pending",
+   "dc": "cb59c385a5b0e68206363eadf01e99343bdec8e7",
    "parts": {
     "obj": [
      "p/8aefe2b4837b170b.json",
@@ -34375,7 +34375,7 @@
    "s": "2026-11-26T18:10:44.673Z",
    "rebased": "2026-11-26T18:12:44.673Z",
    "d": "d/43f.731ca5aaa87670c1.json",
-   "dc": "pending",
+   "dc": "cb59c385a5b0e68206363eadf01e99343bdec8e7",
    "parts": {
     "пре": [
      "p/f02cce293540ed21.json",
@@ -36489,7 +36489,7 @@
    "s": "2026-11-27T02:40:34.438Z",
    "rebased": "2026-11-27T02:42:34.438Z",
    "d": "d/6d.e8517bc0cacd0f1c.json",
-   "dc": "pending",
+   "dc": "cb59c385a5b0e68206363eadf01e99343bdec8e7",
    "parts": {
     "mys": [
      "p/6b1a12deabafb189.json",
@@ -37867,7 +37867,7 @@
    "s": "2026-11-26T18:10:59.880Z",
    "rebased": "2026-11-26T18:12:59.880Z",
    "d": "d/6c.691819083a4a179a.json",
-   "dc": "pending",
+   "dc": "cb59c385a5b0e68206363eadf01e99343bdec8e7",
    "parts": {
     "loo": [
      "p/7aae6a93328d37de.json",
@@ -38869,7 +38869,7 @@
    "s": "2026-11-27T09:12:03.090Z",
    "rebased": "2026-11-27T09:14:03.090Z",
    "d": "d/6e.b3bd0a1d4e0061ec.json",
-   "dc": "pending",
+   "dc": "cb59c385a5b0e68206363eadf01e99343bdec8e7",
    "parts": {
     "nig": [
      "p/b7e51852d5596f2a.json",
@@ -39826,7 +39826,7 @@
    "s": "2026-11-27T11:29:39.486Z",
    "rebased": "2026-11-27T11:31:39.486Z",
    "d": "d/44f.d8c0f4ec80addfae.json",
-   "dc": "pending",
+   "dc": "cb59c385a5b0e68206363eadf01e99343bdec8e7",
    "parts": null
   },
   "fc": {
@@ -39947,7 +39947,7 @@
    "s": "2026-11-27T09:12:58.651Z",
    "rebased": "2026-11-27T09:14:58.651Z",
    "d": "d/43a.958fbc346ab90548.json",
-   "dc": "pending",
+   "dc": "cb59c385a5b0e68206363eadf01e99343bdec8e7",
    "parts": {
     "кос": [
      "p/8ae5255e72d8e877.json",
@@ -40824,7 +40824,7 @@
    "s": "2026-11-27T11:29:40.978Z",
    "rebased": "2026-11-27T11:31:40.978Z",
    "d": "d/43b.250d5646ea3ce160.json",
-   "dc": "pending",
+   "dc": "cb59c385a5b0e68206363eadf01e99343bdec8e7",
    "parts": {
     "люб": [
      "p/966208a1fc6c9e77.json",
@@ -41580,7 +41580,7 @@
    "s": "2026-11-27T11:29:53.942Z",
    "rebased": "2026-11-27T11:31:53.942Z",
    "d": "d/43c.27ba94621984c12c.json",
-   "dc": "pending",
+   "dc": "cb59c385a5b0e68206363eadf01e99343bdec8e7",
    "parts": {
     "мес": [
      "p/a52a06d2bf525291.json",
@@ -44270,17 +44270,17 @@
   "after_at": "2026-12-02T13:37:37.013Z",
   "after_id": 900095017
  },
- "index": "i/68d7096d6ed73e14.json",
+ "index": "i/8c55c378886d680b.json",
  "indexes": [
-  "i/8229bdedf7e8c8d4.json",
   "i/4860b19380ea5bd3.json",
   "i/13e5d22a6c510441.json",
-  "i/68d7096d6ed73e14.json"
+  "i/68d7096d6ed73e14.json",
+  "i/8c55c378886d680b.json"
  ],
  "updated": "2026-12-02T13:37:59.309Z",
- "dataCommit": "a02ec07743332c6b8f34a711eaf1c1575e100782",
+ "dataCommit": "cb59c385a5b0e68206363eadf01e99343bdec8e7",
  "layout": 2,
- "partsCommit": "2d2aa05dbee796b3c7f6dbe7f88987760d0084bf",
+ "partsCommit": "c36029057193c34630b1e7d0ca28b4d0225df9a3",
  "kp": [
   [
    "k/70679b5e0fdf4438.json",
@@ -44304,7 +44304,7 @@
   ],
   [
    "k/3f7e35dfdb41200b.json",
-   "pending"
+   "c36029057193c34630b1e7d0ca28b4d0225df9a3"
   ],
   [
    "k/ebd7fac26e024372.json",
@@ -44344,7 +44344,7 @@
   ],
   [
    "k/9a90c196de347f51.json",
-   "pending"
+   "c36029057193c34630b1e7d0ca28b4d0225df9a3"
   ],
   [
    "k/6db2e1a3d210fa2c.json",
@@ -44356,7 +44356,7 @@
   ],
   [
    "k/ba0898f0e680f015.json",
-   "pending"
+   "c36029057193c34630b1e7d0ca28b4d0225df9a3"
   ],
   [
    "k/d7134e31bd3ba23d.json",
@@ -44388,11 +44388,11 @@
   ],
   [
    "k/7186830588e65156.json",
-   "pending"
+   "c36029057193c34630b1e7d0ca28b4d0225df9a3"
   ],
   [
    "k/2f755875389f6ab9.json",
-   "pending"
+   "c36029057193c34630b1e7d0ca28b4d0225df9a3"
   ],
   [
    "k/8b8b192b698b16c7.json",
@@ -44400,7 +44400,7 @@
   ],
   [
    "k/dce3d40d434686fe.json",
-   "pending"
+   "c36029057193c34630b1e7d0ca28b4d0225df9a3"
   ],
   [
    "k/fffc1bba61797d6c.json",
@@ -44424,7 +44424,7 @@
   ],
   [
    "k/39aeb33cda179bb7.json",
-   "pending"
+   "c36029057193c34630b1e7d0ca28b4d0225df9a3"
   ],
   [
    "k/827e44ac88637d1e.json",
@@ -44460,7 +44460,7 @@
   ],
   [
    "k/4c0eefb2f636ec15.json",
-   "pending"
+   "c36029057193c34630b1e7d0ca28b4d0225df9a3"
   ],
   [
    "k/2a71ab4b23ac876e.json",
@@ -44541,7 +44541,7 @@
  ],
  "playable": [
   "k/fccc6bc23b88334f.json",
-  "pending"
+  "c36029057193c34630b1e7d0ca28b4d0225df9a3"
  ],
  "pictures": [
   [
