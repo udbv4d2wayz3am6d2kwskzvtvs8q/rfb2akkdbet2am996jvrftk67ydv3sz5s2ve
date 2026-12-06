@@ -4596,7 +4596,7 @@
    "s": "2026-12-03T01:08:29.703Z",
    "rebased": "2026-12-03T01:10:29.703Z",
    "d": "d/64.215f51f4c0fdb4ba.json",
-   "dc": "pending",
+   "dc": "73f52b3b8f46d80d7f1f2769d806513f5ab9df00",
    "parts": {
     "dél": [
      "p/8b189423a5e6eed2.json",
@@ -9009,7 +9009,7 @@
    "s": "2026-12-04T03:39:59.519Z",
    "rebased": "2026-12-04T03:41:59.519Z",
    "d": "d/68.44c93d83318b7efc.json",
-   "dc": "pending",
+   "dc": "73f52b3b8f46d80d7f1f2769d806513f5ab9df00",
    "parts": {
     "hou": [
      "p/a661fd494c872f42.json",
@@ -22837,7 +22837,7 @@
    "s": "2026-12-04T10:07:03.439Z",
    "rebased": "2026-12-04T10:09:03.439Z",
    "d": "d/434.25d1164017897600.json",
-   "dc": "pending",
+   "dc": "73f52b3b8f46d80d7f1f2769d806513f5ab9df00",
    "parts": {
     "дне": [
      "p/96306689404351dc.json",
@@ -26164,7 +26164,7 @@
    "s": "2026-12-04T10:06:41.873Z",
    "rebased": "2026-12-04T10:08:41.873Z",
    "d": "d/441.5c7fa9cc0c3d2499.json",
-   "dc": "pending",
+   "dc": "73f52b3b8f46d80d7f1f2769d806513f5ab9df00",
    "parts": {
     "сме": [
      "p/c81899d3a3298f55.json",
@@ -33623,7 +33623,7 @@
    "s": "2026-12-04T03:39:47.126Z",
    "rebased": "2026-12-04T03:41:47.126Z",
    "d": "d/6a.a860bac61ea60b1c.json",
-   "dc": "pending",
+   "dc": "73f52b3b8f46d80d7f1f2769d806513f5ab9df00",
    "parts": {
     "jeo": [
      "p/69a8168a9f97ded3.json",
@@ -44310,17 +44310,17 @@
   "after_at": "2026-12-06T10:53:04.574Z",
   "after_id": 900095087
  },
- "index": "i/56713cbcc9498e11.json",
+ "index": "i/9bac605686200fd0.json",
  "indexes": [
-  "i/c46c6fbaa84df6f9.json",
   "i/24d2f0c0bae010da.json",
   "i/64a3a2903361502d.json",
-  "i/56713cbcc9498e11.json"
+  "i/56713cbcc9498e11.json",
+  "i/9bac605686200fd0.json"
  ],
  "updated": "2026-12-06T10:59:24.420Z",
- "dataCommit": "2750812daf421c25ad503593c814d53e4149f0d0",
+ "dataCommit": "73f52b3b8f46d80d7f1f2769d806513f5ab9df00",
  "layout": 2,
- "partsCommit": "019896567fb2f355751fe64c6537c00b4ff9d3de",
+ "partsCommit": "ff9413bbdd4e206681bae3e0e56313bba252f43a",
  "kp": [
   [
    "k/70679b5e0fdf4438.json",
@@ -44340,7 +44340,7 @@
   ],
   [
    "k/b4defa36e4c98d97.json",
-   "pending"
+   "ff9413bbdd4e206681bae3e0e56313bba252f43a"
   ],
   [
    "k/3c0f1e57a6068de4.json",
@@ -44581,7 +44581,7 @@
  ],
  "playable": [
   "k/6eea0ee04d30d565.json",
-  "pending"
+  "ff9413bbdd4e206681bae3e0e56313bba252f43a"
  ],
  "pictures": [
   [
