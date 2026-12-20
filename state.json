@@ -21188,7 +21188,7 @@
    "s": "2026-12-17T20:19:36.562Z",
    "rebased": "2026-12-17T20:21:36.562Z",
    "d": "d/432.634809868f33f42c.json",
-   "dc": "pending",
+   "dc": "baf83d5a431ffc12959cb8ea6e7ff3efd90c383e",
    "parts": {
     "вим": [
      "p/7fb96e33df5679df.json",
@@ -40032,7 +40032,7 @@
    "s": "2026-12-19T08:37:04.307Z",
    "rebased": "2026-12-19T08:39:04.307Z",
    "d": "d/43a.8df9b6e32cc3f21b.json",
-   "dc": "pending",
+   "dc": "baf83d5a431ffc12959cb8ea6e7ff3efd90c383e",
    "parts": {
     "кос": [
      "p/63ed9ab25fbcb769.json",
@@ -44360,17 +44360,17 @@
   "after_at": "2026-12-20T16:56:28.982Z",
   "after_id": 900095388
  },
- "index": "i/d198077e1133490c.json",
+ "index": "i/d8dbf271b58eed73.json",
  "indexes": [
-  "i/3267017532f53d21.json",
   "i/f1f3d4fe42f465b3.json",
   "i/3c765dff50f5542d.json",
-  "i/d198077e1133490c.json"
+  "i/d198077e1133490c.json",
+  "i/d8dbf271b58eed73.json"
  ],
  "updated": "2026-12-20T16:56:53.593Z",
- "dataCommit": "97dd49c5a81ecaf83e13d52a781e9a6c2a27a246",
+ "dataCommit": "baf83d5a431ffc12959cb8ea6e7ff3efd90c383e",
  "layout": 2,
- "partsCommit": null,
+ "partsCommit": "3925c3f56e70ca3f527a2111388f1434fc86a244",
  "kp": [
   [
    "k/d6b664a5dc34a723.json",
@@ -44466,7 +44466,7 @@
   ],
   [
    "k/1a7bd2fbafefe889.json",
-   "pending"
+   "3925c3f56e70ca3f527a2111388f1434fc86a244"
   ],
   [
    "k/e7f0cabf391b0272.json",
@@ -44631,7 +44631,7 @@
  ],
  "playable": [
   "k/f9452e0948380e43.json",
-  "pending"
+  "3925c3f56e70ca3f527a2111388f1434fc86a244"
  ],
  "pictures": [
   [
