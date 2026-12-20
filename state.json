@@ -24157,7 +24157,7 @@
    "s": "2026-12-19T08:36:54.609Z",
    "rebased": "2026-12-19T08:38:54.609Z",
    "d": "d/437.8564087887e7e4c9.json",
-   "dc": "pending",
+   "dc": "61378c872ef9e3547ec1d376045bbf27356b6c94",
    "parts": {
     "зер": [
      "p/e099dbbdeffedb1f.json",
@@ -32310,7 +32310,7 @@
   "fa": {
    "letter": "ú",
    "b": "b/fa.d88336186a69bcb0.json",
-   "bc": "pending",
+   "bc": "61378c872ef9e3547ec1d376045bbf27356b6c94",
    "n": 26,
    "s": "2026-12-20T03:52:47.536Z",
    "rebased": "2026-12-20T03:54:47.536Z",
@@ -34455,7 +34455,7 @@
    "s": "2026-12-18T14:43:57.440Z",
    "rebased": "2026-12-18T14:45:57.440Z",
    "d": "d/43f.84782092e5a2d13d.json",
-   "dc": "pending",
+   "dc": "61378c872ef9e3547ec1d376045bbf27356b6c94",
    "parts": {
     "пре": [
      "p/b5face8511f75d01.json",
@@ -43321,7 +43321,7 @@
    "s": "2026-12-13T11:57:09.169Z",
    "rebased": "2026-12-13T11:59:09.169Z",
    "d": "d/43e.68202856d72234b8.json",
-   "dc": "pending",
+   "dc": "61378c872ef9e3547ec1d376045bbf27356b6c94",
    "parts": {
     "объ": [
      "p/c6ba9f1c68dd880f.json",
@@ -44360,17 +44360,17 @@
   "after_at": "2026-12-20T03:54:08.721Z",
   "after_id": 900095387
  },
- "index": "i/3267017532f53d21.json",
+ "index": "i/f1f3d4fe42f465b3.json",
  "indexes": [
-  "i/795fec7467fb1bea.json",
   "i/41e55d7f915724ba.json",
   "i/717c6adb3b182c8d.json",
-  "i/3267017532f53d21.json"
+  "i/3267017532f53d21.json",
+  "i/f1f3d4fe42f465b3.json"
  ],
  "updated": "2026-12-20T03:54:37.424Z",
- "dataCommit": "c1a2895054414ebee962fc5dcc540a38f91eb60c",
+ "dataCommit": "61378c872ef9e3547ec1d376045bbf27356b6c94",
  "layout": 2,
- "partsCommit": "5e2fdfdf35669bab7742c3e81c6d0a5220bfd4a1",
+ "partsCommit": "29b07d6b45e320c435dfba5c7dca19822b25103a",
  "kp": [
   [
    "k/d6b664a5dc34a723.json",
@@ -44582,7 +44582,7 @@
   ],
   [
    "k/465c7c2a4b882b26.json",
-   "pending"
+   "29b07d6b45e320c435dfba5c7dca19822b25103a"
   ],
   [
    "k/ae310300fd0fee02.json",
@@ -44631,7 +44631,7 @@
  ],
  "playable": [
   "k/e76a079c0cb0b12f.json",
-  "pending"
+  "29b07d6b45e320c435dfba5c7dca19822b25103a"
  ],
  "pictures": [
   [
