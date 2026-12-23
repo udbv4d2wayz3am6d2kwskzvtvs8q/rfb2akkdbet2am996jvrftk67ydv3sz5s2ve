@@ -7065,7 +7065,7 @@
    "s": "2026-12-17T20:19:23.283Z",
    "rebased": "2026-12-17T20:21:23.283Z",
    "d": "d/66.de116e4fac038f11.json",
-   "dc": "pending",
+   "dc": "57ee8fdc83fa4c265545a09f63445a80733b13aa",
    "parts": {
     "fra": [
      "p/3e1da19055e80a21.json",
@@ -9009,7 +9009,7 @@
    "s": "2026-12-18T14:44:11.273Z",
    "rebased": "2026-12-18T14:46:11.273Z",
    "d": "d/68.4bc5009affaa3766.json",
-   "dc": "pending",
+   "dc": "57ee8fdc83fa4c265545a09f63445a80733b13aa",
    "parts": {
     "hou": [
      "p/e3abe39f12cea001.json",
@@ -17716,7 +17716,7 @@
    "s": "2026-12-18T20:20:02.962Z",
    "rebased": "2026-12-18T20:22:02.962Z",
    "d": "d/77.150071bd432466ef.json",
-   "dc": "pending",
+   "dc": "57ee8fdc83fa4c265545a09f63445a80733b13aa",
    "parts": {
     "war": [
      "p/a83361c5a06b0c5d.json",
@@ -26194,7 +26194,7 @@
    "s": "2026-12-18T20:20:15.903Z",
    "rebased": "2026-12-18T20:22:15.903Z",
    "d": "d/441.00850665e04bdd64.json",
-   "dc": "pending",
+   "dc": "57ee8fdc83fa4c265545a09f63445a80733b13aa",
    "parts": {
     "сме": [
      "p/b8e57d46a9d1a22a.json",
@@ -29672,7 +29672,7 @@
    "s": "2026-12-17T20:19:45.243Z",
    "rebased": "2026-12-17T20:21:45.243Z",
    "d": "d/445.b30a378b5bc01e25.json",
-   "dc": "pending",
+   "dc": "57ee8fdc83fa4c265545a09f63445a80733b13aa",
    "parts": {
     "хау": [
      "p/10e5c548f5db17d2.json",
@@ -30284,7 +30284,7 @@
   "446": {
    "letter": "ц",
    "b": "b/446.0119cde5767fdbdd.json",
-   "bc": "pending",
+   "bc": "57ee8fdc83fa4c265545a09f63445a80733b13aa",
    "n": 889,
    "s": "2026-12-23T09:09:08.887Z",
    "rebased": "2026-12-23T09:11:08.887Z",
@@ -32326,7 +32326,7 @@
    "s": "2026-12-17T04:52:02.060Z",
    "rebased": "2026-12-17T04:54:02.060Z",
    "d": "d/6f.2b95c605477607c7.json",
-   "dc": "pending",
+   "dc": "57ee8fdc83fa4c265545a09f63445a80733b13aa",
    "parts": {
     "obj": [
      "p/8aefe2b4837b170b.json",
@@ -34455,7 +34455,7 @@
    "s": "2026-12-18T14:43:57.440Z",
    "rebased": "2026-12-18T14:45:57.440Z",
    "d": "d/43f.b556cf68730595be.json",
-   "dc": "pending",
+   "dc": "57ee8fdc83fa4c265545a09f63445a80733b13aa",
    "parts": {
     "пре": [
      "p/b5face8511f75d01.json",
@@ -35327,7 +35327,7 @@
    "s": "2026-12-18T14:44:17.526Z",
    "rebased": "2026-12-18T14:46:17.526Z",
    "d": "d/6b.dda376fe288500db.json",
-   "dc": "pending",
+   "dc": "57ee8fdc83fa4c265545a09f63445a80733b13aa",
    "parts": {
     "kur": [
      "p/6019ca2b6e411ee2.json",
@@ -38954,7 +38954,7 @@
    "s": "2026-12-18T20:19:57.835Z",
    "rebased": "2026-12-18T20:21:57.835Z",
    "d": "d/6e.f0d29c81a89c69c4.json",
-   "dc": "pending",
+   "dc": "57ee8fdc83fa4c265545a09f63445a80733b13aa",
    "parts": {
     "nig": [
      "p/f8222840c8e0815a.json",
@@ -40032,7 +40032,7 @@
    "s": "2026-12-19T08:37:04.307Z",
    "rebased": "2026-12-19T08:39:04.307Z",
    "d": "d/43a.d2c415477601c11b.json",
-   "dc": "pending",
+   "dc": "57ee8fdc83fa4c265545a09f63445a80733b13aa",
    "parts": {
     "кос": [
      "p/63ed9ab25fbcb769.json",
@@ -44360,17 +44360,17 @@
   "after_at": "2026-12-23T09:03:34.609Z",
   "after_id": 900095467
  },
- "index": "i/956a73954b2fb81d.json",
+ "index": "i/2d317740ebe16cd8.json",
  "indexes": [
-  "i/1152c84336b52893.json",
   "i/b6c92422960c89be.json",
   "i/498ea764f9fd5f41.json",
-  "i/956a73954b2fb81d.json"
+  "i/956a73954b2fb81d.json",
+  "i/2d317740ebe16cd8.json"
  ],
  "updated": "2026-12-23T09:11:04.574Z",
- "dataCommit": "f8c3ea96c5491b3652115ae88cae4a2e1174fcb4",
+ "dataCommit": "57ee8fdc83fa4c265545a09f63445a80733b13aa",
  "layout": 2,
- "partsCommit": "da498e2f3697ff34e87796abc4148adae8f273a0",
+ "partsCommit": "c1afa4b7ac764df9a62ea970f303f621d14363df",
  "kp": [
   [
    "k/d6b664a5dc34a723.json",
@@ -44390,7 +44390,7 @@
   ],
   [
    "k/80c0ad2e92f947f4.json",
-   "pending"
+   "c1afa4b7ac764df9a62ea970f303f621d14363df"
   ],
   [
    "k/661d97420d3b3b4e.json",
@@ -44454,7 +44454,7 @@
   ],
   [
    "k/f391e29fca151b8d.json",
-   "pending"
+   "c1afa4b7ac764df9a62ea970f303f621d14363df"
   ],
   [
    "k/5a346bdab318f786.json",
@@ -44462,7 +44462,7 @@
   ],
   [
    "k/68c78f4a1bf4e327.json",
-   "pending"
+   "c1afa4b7ac764df9a62ea970f303f621d14363df"
   ],
   [
    "k/dce95f2949d36568.json",
@@ -44631,7 +44631,7 @@
  ],
  "playable": [
   "k/4497582365038585.json",
-  "pending"
+  "c1afa4b7ac764df9a62ea970f303f621d14363df"
  ],
  "pictures": [
   [
