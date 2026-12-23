@@ -318,7 +318,7 @@
   "33": {
    "letter": "3",
    "b": "b/33.fba6ab0e1c6d82d4.json",
-   "bc": "pending",
+   "bc": "eceac0678390a93dac5fdb79dfd9fb8c8979f78a",
    "n": 898,
    "s": "2026-12-23T23:57:43.376Z",
    "rebased": "2026-12-23T23:59:43.376Z",
@@ -3429,7 +3429,7 @@
    "s": "2026-12-17T20:19:28.170Z",
    "rebased": "2026-12-17T20:21:28.170Z",
    "d": "d/63.2b4d294cd6dc9011.json",
-   "dc": "pending",
+   "dc": "eceac0678390a93dac5fdb79dfd9fb8c8979f78a",
    "parts": {
     "cha": [
      "p/cd17a972e252b0fa.json",
@@ -4596,7 +4596,7 @@
    "s": "2026-12-17T04:51:56.511Z",
    "rebased": "2026-12-17T04:53:56.511Z",
    "d": "d/64.c00313caf4112661.json",
-   "dc": "pending",
+   "dc": "eceac0678390a93dac5fdb79dfd9fb8c8979f78a",
    "parts": {
     "dél": [
      "p/8b189423a5e6eed2.json",
@@ -11058,7 +11058,7 @@
    "s": "2026-12-19T08:36:59.431Z",
    "rebased": "2026-12-19T08:38:59.431Z",
    "d": "d/70.b57be7707c8dd184.json",
-   "dc": "pending",
+   "dc": "eceac0678390a93dac5fdb79dfd9fb8c8979f78a",
    "parts": {
     "pie": [
      "p/50b41adb5c663098.json",
@@ -13168,7 +13168,7 @@
    "s": "2026-12-18T20:20:40.310Z",
    "rebased": "2026-12-18T20:22:40.310Z",
    "d": "d/73.a1ec274357787fe5.json",
-   "dc": "pending",
+   "dc": "eceac0678390a93dac5fdb79dfd9fb8c8979f78a",
    "parts": {
     "sou": [
      "p/c3ab344659e04345.json",
@@ -14930,7 +14930,7 @@
    "s": "2026-12-20T23:06:23.615Z",
    "rebased": "2026-12-20T23:08:23.615Z",
    "d": "d/74.272fb69193a0ec23.json",
-   "dc": "pending",
+   "dc": "eceac0678390a93dac5fdb79dfd9fb8c8979f78a",
    "parts": {
     "the": [
      "p/3815331303311f57.json",
@@ -18424,7 +18424,7 @@
   "79": {
    "letter": "y",
    "b": "b/79.fa2a22853e817e25.json",
-   "bc": "pending",
+   "bc": "eceac0678390a93dac5fdb79dfd9fb8c8979f78a",
    "n": 2904,
    "s": "2026-12-23T23:57:40.037Z",
    "rebased": "2026-12-23T23:59:40.037Z",
@@ -18448,7 +18448,7 @@
     ],
     "you": [
      "p/2eea2423f821ce71.json",
-     "pending",
+     "f5d34cb9c76c0c1f8d5c21eb7d1f019bd26de8c7",
      993
     ],
     "yag": [
@@ -18488,7 +18488,7 @@
     ],
     "yes": [
      "p/f8ef973aaa1a7391.json",
-     "pending",
+     "f5d34cb9c76c0c1f8d5c21eb7d1f019bd26de8c7",
      42
     ],
     "yas": [
@@ -18513,7 +18513,7 @@
     ],
     "yuk": [
      "p/785b698a4c1c7338.json",
-     "pending",
+     "f5d34cb9c76c0c1f8d5c21eb7d1f019bd26de8c7",
      25
     ],
     "yom": [
@@ -18578,12 +18578,12 @@
     ],
     "yun": [
      "p/9388883ab43cfafb.json",
-     "pending",
+     "f5d34cb9c76c0c1f8d5c21eb7d1f019bd26de8c7",
      60
     ],
     "yeo": [
      "p/4855ecd00b9b9c70.json",
-     "pending",
+     "f5d34cb9c76c0c1f8d5c21eb7d1f019bd26de8c7",
      125
     ],
     "yuc": [
@@ -18608,7 +18608,7 @@
     ],
     "yap": [
      "p/0536d2caabc57826.json",
-     "pending",
+     "f5d34cb9c76c0c1f8d5c21eb7d1f019bd26de8c7",
      3
     ],
     "yul": [
@@ -18628,7 +18628,7 @@
     ],
     "yak": [
      "p/534838e68aabae4a.json",
-     "pending",
+     "f5d34cb9c76c0c1f8d5c21eb7d1f019bd26de8c7",
      39
     ],
     "yow": [
@@ -24157,7 +24157,7 @@
    "s": "2026-12-19T08:36:54.609Z",
    "rebased": "2026-12-19T08:38:54.609Z",
    "d": "d/437.858d683d306d39bf.json",
-   "dc": "pending",
+   "dc": "eceac0678390a93dac5fdb79dfd9fb8c8979f78a",
    "parts": {
     "зер": [
      "p/e099dbbdeffedb1f.json",
@@ -25432,7 +25432,7 @@
    "s": "2026-12-19T08:37:22.343Z",
    "rebased": "2026-12-19T08:39:22.343Z",
    "d": "d/440.a9d31308b4bf8050.json",
-   "dc": "pending",
+   "dc": "eceac0678390a93dac5fdb79dfd9fb8c8979f78a",
    "parts": {
     "рож": [
      "p/fabcec17abdb6e2f.json",
@@ -27521,7 +27521,7 @@
    "s": "2026-12-17T20:19:16.972Z",
    "rebased": "2026-12-17T20:21:16.972Z",
    "d": "d/442.7e54d71103ef7a0c.json",
-   "dc": "pending",
+   "dc": "eceac0678390a93dac5fdb79dfd9fb8c8979f78a",
    "parts": {
     "тай": [
      "p/8dc8f060e9a46a26.json",
@@ -31457,7 +31457,7 @@
    "s": "2026-12-17T04:51:54.716Z",
    "rebased": "2026-12-17T04:53:54.716Z",
    "d": "d/7a.94eb6cd54c44d863.json",
-   "dc": "pending",
+   "dc": "eceac0678390a93dac5fdb79dfd9fb8c8979f78a",
    "parts": null
   },
   "4af": {
@@ -33668,7 +33668,7 @@
    "s": "2026-12-18T14:43:53.867Z",
    "rebased": "2026-12-18T14:45:53.867Z",
    "d": "d/6a.045f8df4ee4b9bb8.json",
-   "dc": "pending",
+   "dc": "eceac0678390a93dac5fdb79dfd9fb8c8979f78a",
    "parts": {
     "jeo": [
      "p/69a8168a9f97ded3.json",
@@ -34455,7 +34455,7 @@
    "s": "2026-12-18T14:43:57.440Z",
    "rebased": "2026-12-18T14:45:57.440Z",
    "d": "d/43f.dceff94f246ab95e.json",
-   "dc": "pending",
+   "dc": "eceac0678390a93dac5fdb79dfd9fb8c8979f78a",
    "parts": {
     "пре": [
      "p/b5face8511f75d01.json",
@@ -36569,7 +36569,7 @@
    "s": "2026-12-18T14:44:21.622Z",
    "rebased": "2026-12-18T14:46:21.622Z",
    "d": "d/6d.43bd1e1d49c37890.json",
-   "dc": "pending",
+   "dc": "eceac0678390a93dac5fdb79dfd9fb8c8979f78a",
    "parts": {
     "mys": [
      "p/c81033c1aab7fd8e.json",
@@ -38954,7 +38954,7 @@
    "s": "2026-12-18T20:19:57.835Z",
    "rebased": "2026-12-18T20:21:57.835Z",
    "d": "d/6e.e6675b586dbc00ea.json",
-   "dc": "pending",
+   "dc": "eceac0678390a93dac5fdb79dfd9fb8c8979f78a",
    "parts": {
     "nig": [
      "p/f8222840c8e0815a.json",
@@ -41665,7 +41665,7 @@
    "s": "2026-12-20T23:06:05.865Z",
    "rebased": "2026-12-20T23:08:05.865Z",
    "d": "d/43c.a10353ac6cb9cccb.json",
-   "dc": "pending",
+   "dc": "eceac0678390a93dac5fdb79dfd9fb8c8979f78a",
    "parts": {
     "мес": [
      "p/436e9c3f986e6184.json",
@@ -44360,17 +44360,17 @@
   "after_at": "2026-12-23T23:58:57.900Z",
   "after_id": 900095493
  },
- "index": "i/fa28f5569e8a4afd.json",
+ "index": "i/9ba1be88ba41ddcd.json",
  "indexes": [
-  "i/956a73954b2fb81d.json",
   "i/2d317740ebe16cd8.json",
   "i/7e7c3ba421c2c610.json",
-  "i/fa28f5569e8a4afd.json"
+  "i/fa28f5569e8a4afd.json",
+  "i/9ba1be88ba41ddcd.json"
  ],
  "updated": "2026-12-23T23:59:35.724Z",
- "dataCommit": "ee79f658d4a588f5a86d7a4299aaa27465410bb8",
+ "dataCommit": "eceac0678390a93dac5fdb79dfd9fb8c8979f78a",
  "layout": 2,
- "partsCommit": "1bee7bd20d776b7b7d7518ca3617cf6f45ca8124",
+ "partsCommit": "f5d34cb9c76c0c1f8d5c21eb7d1f019bd26de8c7",
  "kp": [
   [
    "k/d6b664a5dc34a723.json",
@@ -44618,7 +44618,7 @@
   ],
   [
    "k/a23a325007922dd5.json",
-   "pending"
+   "f5d34cb9c76c0c1f8d5c21eb7d1f019bd26de8c7"
   ],
   [
    "k/6290bad6eb6ac086.json",
@@ -44631,7 +44631,7 @@
  ],
  "playable": [
   "k/7141a4a69745fb00.json",
-  "pending"
+  "f5d34cb9c76c0c1f8d5c21eb7d1f019bd26de8c7"
  ],
  "pictures": [
   [
